@@ -1,0 +1,257 @@
+.actual-vs-predicted {
+  width: 100%;
+}
+
+.actual-vs-predicted h2 {
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 1.8em;
+}
+
+.loading {
+  text-align: center;
+  padding: 50px;
+  color: #667eea;
+  font-size: 1.1em;
+}
+
+.stats-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.stat-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 25px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.stat-label {
+  font-size: 0.9em;
+  opacity: 0.9;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.stat-value {
+  font-size: 2.5em;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.stat-desc {
+  font-size: 0.85em;
+  opacity: 0.85;
+}
+
+.chart-container {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 25px;
+  margin-bottom: 40px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.chart-container h3 {
+  margin-top: 0;
+  color: #333;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.chart-note {
+  text-align: center;
+  color: #666;
+  font-size: 0.9em;
+  margin-top: 15px;
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 4px;
+}
+
+.custom-tooltip {
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.custom-tooltip p {
+  margin: 5px 0;
+  color: #333;
+}
+
+.custom-tooltip .team-name {
+  font-weight: bold;
+  color: #667eea;
+  margin-bottom: 8px;
+}
+
+.custom-tooltip .positive-error {
+  color: #fa709a;
+}
+
+.custom-tooltip .negative-error {
+  color: #43e97b;
+}
+
+.teams-table {
+  margin-bottom: 40px;
+}
+
+.teams-table h3 {
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 1.3em;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.teams-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.teams-table th {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 15px;
+  text-align: left;
+  font-weight: bold;
+}
+
+.teams-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.teams-table tbody tr:hover {
+  background: #f5f5f5;
+}
+
+.teams-table .team-name {
+  font-weight: 500;
+  color: #333;
+}
+
+.teams-table .overestimate {
+  color: #fa709a;
+  font-weight: bold;
+}
+
+.teams-table .underestimate {
+  color: #43e97b;
+  font-weight: bold;
+}
+
+.teams-table .perfect {
+  color: #667eea;
+  font-weight: bold;
+}
+
+.accuracy-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  height: 24px;
+}
+
+.accuracy-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.3s;
+  min-width: 30px;
+}
+
+.accuracy-text {
+  position: absolute;
+  left: 10px;
+  color: white;
+  font-weight: bold;
+  font-size: 0.85em;
+  z-index: 1;
+}
+
+.insights-section {
+  margin-top: 40px;
+}
+
+.insights-section h3 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 1.3em;
+}
+
+.insights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.insight-card {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.insight-card h4 {
+  color: #333;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 1.1em;
+}
+
+.insight-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.insight-card li {
+  padding: 8px 0;
+  color: #555;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  font-size: 0.95em;
+}
+
+.insight-card li:last-child {
+  border-bottom: none;
+}
+
+@media (max-width: 768px) {
+  .stats-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .insights-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .teams-table table {
+    font-size: 0.9em;
+  }
+
+  .teams-table td,
+  .teams-table th {
+    padding: 8px 10px;
+  }
+}
